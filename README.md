@@ -14,7 +14,9 @@ Cruise the streets of Los Angeles, look into a corner and choose your ride in 3D
 
 > **First Windows beta** · [Download HarleyVR for Windows](https://github.com/WiseSoundDaryl/harley-supermodel-vr/releases/download/v0.1.0-beta.1/HarleyVR-Windows-x64.zip) · [Release notes and source](https://github.com/WiseSoundDaryl/harley-supermodel-vr/releases/tag/v0.1.0-beta.1)
 >
-> **Bring your own game.** HarleyVR requires a legally obtained **Revision B** ROM set, `harleyb.zip`. ROMs are not included; please do not request or upload them here.
+> **[Optional beta 2](https://github.com/WiseSoundDaryl/harley-supermodel-vr/releases/tag/v0.1.0-beta.2)** adds a graphics preset menu for direct Meta PC VR and accepts both Revision B filenames.
+
+Bring your own legally obtained **Export Revision B** ROM set. Please keep game archives out of bug reports.
 
 **Using a Quest on PC?** One Quest player reported successful riding through SteamVR after relaunching the game. Start **HarleyVR-SteamVR.exe** if you use Steam Link or another SteamVR connection. For direct Meta PC VR, enter a wired Quest Link or Air Link session, close SteamVR, and open **HarleyVR-Meta.exe**. Direct Meta on Quest is still unconfirmed. [Steam Link setup](https://help.steampowered.com/en/faqs/view/0E2C-406B-9135-38A4) · [Meta Link setup](https://www.meta.com/help/quest/509273027107091/)
 
@@ -46,7 +48,7 @@ Regular arcade play is the default in both editions. In the SteamVR edition, cho
 
 ## SteamVR ride menu
 
-The SteamVR edition opens with the ride menu. You can bring it up again during play to adjust comfort, camera position and audio, or enter the original arcade settings. The Meta PC VR edition opens directly into the arcade game.
+The SteamVR edition opens with the ride menu. You can bring it up again during play to adjust comfort, camera position and audio, or enter the original arcade settings. Direct Meta PC VR opens the arcade game immediately in beta 1. Beta 2 offers a graphics preset before the ride.
 
 <table>
 <tr>
@@ -65,13 +67,13 @@ Click the **left stick** to open or close the menu. You can also hold the **left
 ## Getting started
 
 1. Extract the entire **HarleyVR-Windows-x64.zip** into a writable folder.
-2. Put your own complete **Export, Revision B** set at `ROMs/harleyb.zip`. If you already own the standalone Revision B set as `harley.zip`, copy it into `ROMs` and name the copy `harleyb.zip`. Leave it zipped.
+2. Copy **one** complete, standalone **Export Revision B** ZIP into `ROMs`. **Beta 2:** Keep its existing name (`harley.zip` or `harleyb.zip`). **Beta 1:** Name the copy `harleyb.zip`. Leave the game zipped.
 3. Choose the launcher for the PC VR software you use. **HarleyVR.exe** also lets you pick either edition.
 
 | Edition | Open first | Launch |
 | --- | --- | --- |
 | **SteamVR** | SteamVR, with your headset and controllers ready | **HarleyVR-SteamVR.exe**. Choose **Enter game** in the ride menu. |
-| **Meta PC VR** | Meta Horizon Link, with SteamVR closed | **HarleyVR-Meta.exe**. The arcade game starts directly. |
+| **Meta PC VR** | Meta Horizon Link, with SteamVR closed | **HarleyVR-Meta.exe**. In beta 2, choose a graphics preset and press **A**. Beta 1 starts the arcade game directly. |
 
 **Want a sharper picture in SteamVR?** At startup, open **Graphics → Render quality** and select **Quality (100%)**, then choose **Back → Enter game**. A fresh install uses **Performance (50%)**. **Balanced (75%)** is a middle option if Quality affects smoothness. The percentages apply to SteamVR’s recommended width and height per eye.
 
@@ -87,6 +89,8 @@ HarleyVR uses OpenXR on 64-bit Windows. If your headset runs through SteamVR, ch
 | --- | --- | --- |
 | SteamVR | PlayStation VR2 (PS VR2), Sony’s PC adapter and Sense controllers | 120 Hz |
 | Meta PC VR | Oculus Rift S and Touch controllers | 80 Hz |
+
+Rift S owners can [compare the three beta 2 graphics presets](Docs/RIFT-S-PRESET-COMPARISON.md) on the same stretch of road.
 
 The test PC ran Windows 11 Pro with a Ryzen 7 5800X3D, GeForce RTX 3090 (24 GB), and 32 GB RAM. Reports from players using other PC headsets are welcome.
 

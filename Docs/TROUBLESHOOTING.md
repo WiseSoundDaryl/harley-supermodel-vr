@@ -8,7 +8,9 @@ GitHub's source-code archive is for developers. Download the **Windows player ZI
 
 ## Missing game
 
-Beta 1 looks for `ROMs/harleyb.zip` in the extracted player folder. The game is **Harley-Davidson & L.A. Riders (Export, Revision B)**. If your complete standalone Revision B archive is named `harley.zip`, make a copy in `ROMs` named `harleyb.zip`. Keep it zipped. Revision A and mixed-revision archives are unsuitable for this beta.
+**Beta 2:** Put one complete, standalone **Harley-Davidson & L.A. Riders (Export, Revision B)** archive in the extracted player folder’s `ROMs` directory. Keep its name (`harley.zip` or `harleyb.zip`) and leave it zipped. If the launcher reports missing files or a different revision, check the contents of your set.
+
+**Beta 1:** Name the copy in `ROMs` **`harleyb.zip`**.
 
 ## Choose your VR runtime
 
