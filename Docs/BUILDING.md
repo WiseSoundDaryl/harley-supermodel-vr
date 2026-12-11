@@ -1,12 +1,15 @@
 # Building HarleyVR on Windows
 
-The beta uses two Windows x64 executables. The repository's `Src/` and `Makefiles/` carry the SteamVR edition. The Meta PC VR edition uses a separately playtested executable. The versioned source assets include the PowerPC training counters and the edition-specific build instructions. Use the matching archive from the [GitHub Releases page](https://github.com/WiseSoundDaryl/harley-supermodel-vr/releases).
+The beta 3 player ZIP contains three Windows x64 game executables and four matching source archives under `Sources/`. The repository's `Src/` and `Makefiles/` carry the SteamVR edition. The full direct Meta build changes the ride-menu preferences filename so both runtimes save their settings separately. The classic Meta option uses the earlier playtested executable. The versioned source assets include the PowerPC training counters and the edition-specific build instructions. Use the matching archive from the [GitHub Releases page](https://github.com/WiseSoundDaryl/harley-supermodel-vr/releases).
 
 | Edition | Source archive | Reference executable SHA-256 |
 | --- | --- | --- |
 | SteamVR | `HarleyVR-PSVR2-source.zip` | `ad45a8fb2911fd94b40c132b499ccc748043d4307e3e44056201032ece38223a` |
-| Meta PC VR | `HarleyVR-RiftS-source.zip` | `5c10ba397d591a5ed1a1b4659833c8f05ae98a4009205f398c1b9d0a1e3f8680` |
+| Full direct Meta ride menu | `HarleyVR-MetaRide-source.zip` | `ee895853eef5a161c4ff4e5c1dca37a1a4ef25a0b5e6b7377f443bed95dc7a8e` |
+| Classic Meta PC VR | `HarleyVR-RiftS-source.zip` | `5c10ba397d591a5ed1a1b4659833c8f05ae98a4009205f398c1b9d0a1e3f8680` |
 | Windows launcher and package builder | `HarleyVR-Launchers-source.zip` | [Launcher source](../packaging/beta/Launcher/HarleyVR.cs) |
+
+The [checked Meta build inputs](../packaging/beta/MetaRide/SOURCE.json) and [source difference from the SteamVR build](../packaging/beta/MetaRide/menu-preferences.patch) correspond to the Meta ride-menu archive.
 
 ## Compile an emulator
 

@@ -1,6 +1,6 @@
 # HarleyVR ride menu
 
-The **SteamVR edition** includes the ride menu at startup and during play. The **Meta PC VR edition** uses the original arcade interface.
+In beta 3, SteamVR and direct Meta PC VR include the full ride menu at startup and during play. For the earlier Meta arcade interface, open **HarleyVR.exe** and select **Original Meta arcade startup and desktop graphics**.
 
 <p align="center"><img src="Images/menu-main.png" width="840" alt="HarleyVR ride menu with the original game's three-rider closing image" /></p>
 
@@ -35,7 +35,7 @@ The headset's system/Home button is not a HarleyVR menu binding. Click the **lef
 | Rider height / camera pullback | Changes the seated camera offset, in game units rather than metres | On Resume |
 | Virtual screen width | Changes the apparent width of theater screens, from 40–100 degrees | Immediately |
 | Desktop FOV | Changes the desktop preview's field of view | On Resume; unavailable in headset sessions |
-| Graphics → Render quality | Performance (50%, default), Balanced (75%) or Quality (100%) of SteamVR's recommended width and height per eye | Choose at startup, then **Back → Enter game** |
+| Graphics → Render quality | Performance (50%), Balanced (75%) or Quality (100%) of the runtime’s recommended width and height per eye. Fresh defaults are Performance on SteamVR and Balanced on direct Meta. | Choose at startup, then **Back → Enter game** |
 
 Higher render quality gives a sharper image and requires more GPU power. It leaves the headset refresh rate and lens FOV unchanged. Camera stabilization and the dark surroundings of theater screens remain active when the vignette is off. Some hills may still trigger the vignette when enabled.
 
@@ -73,6 +73,6 @@ To reveal the region selector, open **GAME ASSIGNMENTS**, then enter **Shift up,
 
 ## Preferences and artwork
 
-Menu preferences are stored in **`Config/HarleyVRMenu.ini`** for your profile. Your original `Supermodel.ini`, ROM archive and save slots remain unchanged. If preferences cannot be saved, the previous settings file is kept.
+SteamVR saves ride-menu preferences in **`Config/HarleyVRMenu.ini`**. Direct Meta uses **`Config/HarleyVRMetaMenu.ini`** in beta 3. Your original `Supermodel.ini`, ROM archive and save slots remain unchanged. If preferences cannot be saved, the previous settings file is kept.
 
 The three-rider picture comes from your own game ROM. Its sunny skyline and the original promotional lines “Feel the freedom only a Harley can give.” and “Things that Go Vroom...” bring the arcade's presentation into the menu. The game artwork and promotional material belong to their respective rights holders.

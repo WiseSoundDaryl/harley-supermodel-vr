@@ -8,7 +8,7 @@ GitHub's source-code archive is for developers. Download the **Windows player ZI
 
 ## Missing game
 
-**Beta 2:** Put one complete, standalone **Harley-Davidson & L.A. Riders (Export, Revision B)** archive in the extracted player folder’s `ROMs` directory. Keep its name (`harley.zip` or `harleyb.zip`) and leave it zipped. If the launcher reports missing files or a different revision, check the contents of your set.
+**Beta 2 and 3:** Put one complete, standalone **Harley-Davidson & L.A. Riders (Export, Revision B)** archive in the extracted player folder’s `ROMs` directory. Keep its name (`harley.zip` or `harleyb.zip`) and leave it zipped. If the launcher reports missing files or a different revision, check the contents of your set.
 
 **Beta 1:** Name the copy in `ROMs` **`harleyb.zip`**.
 
@@ -17,6 +17,8 @@ GitHub's source-code archive is for developers. Download the **Windows player ZI
 **SteamVR.** Start SteamVR, confirm it sees your headset and controllers, then open `HarleyVR-SteamVR.exe`. For a PlayStation VR2 headset, first complete setup in Sony’s PlayStation VR2 App with its PC adapter.
 
 **Meta PC VR.** Open Meta Horizon Link on the PC. On Quest, enter a wired Quest Link or wireless Air Link session in the headset. Once connected, close SteamVR and launch `HarleyVR-Meta.exe`. If you are using the Steam Link app in your headset, use `HarleyVR-SteamVR.exe` instead. If the direct Meta launcher fails, include its exact message, your headset model and your connection method when reporting it.
+
+In beta 3, the Meta launcher opens the full ride menu. For the classic riding build, open **HarleyVR.exe** and choose **Original Meta arcade startup and desktop graphics**. The [beta 2 download](https://github.com/WiseSoundDaryl/harley-supermodel-vr/releases/tag/v0.1.0-beta.2) is also available.
 
 See [tested hardware](RELEASE-STATUS.md) for the headsets used in playtests.
 
@@ -66,6 +68,6 @@ The Windows player package keeps settings in `Config`, progress in `Saves` and c
 
 ## Reporting a problem
 
-For beta 1, reply in the community thread where HarleyVR was shared, such as the [public launch thread on r/VRGaming](https://www.reddit.com/r/VRGaming/comments/1y1gvm4/harleydavidson_la_riders_pcvr_mod_out_now/). If you received a test build directly, you can also send your report to the person who shared it.
+For beta feedback, reply in the community thread where HarleyVR was shared, such as the [public launch thread on r/VRGaming](https://www.reddit.com/r/VRGaming/comments/1y1gvm4/harleydavidson_la_riders_pcvr_mod_out_now/). If you received a test build directly, you can also send your report to the person who shared it.
 
 Include the build, headset, runtime, render preset, headset refresh rate (if known), PC specifications and steps to reproduce the problem. For a riding hitch, include the rider and the road or landmark where it happened. Remove personal paths from log excerpts. Never upload ROMs, save states or private account data.

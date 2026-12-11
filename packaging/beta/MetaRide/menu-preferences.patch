@@ -1,0 +1,11 @@
+--- a/Src/OSD/SDL/Main.cpp
++++ b/Src/OSD/SDL/Main.cpp
+@@ -1737,7 +1737,7 @@
+     // Game music remains controlled by explicit config/CLI or cabinet settings.
+     // No original INI/NVRAM edits.
+     s_userMenu=std::make_unique<HarleyMenuIntegration>(s_runtime_config,Inputs,
+-      FileSystemPath::GetPath(FileSystemPath::Config)+"HarleyVRMenu.ini",userMenuInteractive,headsetEnabled);
++      FileSystemPath::GetPath(FileSystemPath::Config)+"HarleyVRMetaMenu.ini",userMenuInteractive,headsetEnabled);
+     theaterScreen=TheaterScreenControls(s_runtime_config["StereoTheaterScreenAngle"].ValueAs<float>());
+     InfoLog("HarleyVR menu: click left stick, or hold left side grip and click right stick (Tab on desktop). PS/Home stays with SteamVR. A/Cross selects; B/Circle returns; Graphics has startup quality presets.");
+   }

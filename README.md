@@ -2,7 +2,7 @@
 
 <p align="center"><img src="Docs/Images/status.svg" width="760" alt="Windows 64-bit · OpenXR · SteamVR and Meta PC VR · Windows beta" /></p>
 
-<p align="center"><b><a href="#the-ride">Features</a> · <a href="#screenshots">Screenshots</a> · <a href="#steamvr-ride-menu">Ride menu</a> · <a href="#getting-started">Setup</a> · <a href="#controls">Controls</a> · <a href="#known-limitations">Known limitations</a> · <a href="Docs/BUILDING.md">For developers</a></b></p>
+<p align="center"><b><a href="#the-ride">Features</a> · <a href="#screenshots">Screenshots</a> · <a href="#ride-menu">Ride menu</a> · <a href="#getting-started">Setup</a> · <a href="#controls">Controls</a> · <a href="#known-limitations">Known limitations</a> · <a href="Docs/BUILDING.md">For developers</a></b></p>
 
 # HarleyVR
 
@@ -12,6 +12,8 @@
 
 Cruise the streets of Los Angeles, look into a corner and choose your ride in 3D. HarleyVR is an unofficial VR conversion built on the [Supermodel emulator](https://github.com/trzy/Supermodel), with stereoscopic depth, independent head tracking and VR controller support.
 
+> **Optional beta 3 · Full Meta ride menu** · [Download the Windows preview](https://github.com/WiseSoundDaryl/harley-supermodel-vr/releases/download/v0.1.0-beta.3/HarleyVR-Meta-Ride-Menu-Preview.zip) · [Quest Link test and release notes](https://github.com/WiseSoundDaryl/harley-supermodel-vr/releases/tag/v0.1.0-beta.3)
+>
 > **First Windows beta** · [Download HarleyVR for Windows](https://github.com/WiseSoundDaryl/harley-supermodel-vr/releases/download/v0.1.0-beta.1/HarleyVR-Windows-x64.zip) · [Release notes and source](https://github.com/WiseSoundDaryl/harley-supermodel-vr/releases/tag/v0.1.0-beta.1)
 >
 > **[Optional beta 2](https://github.com/WiseSoundDaryl/harley-supermodel-vr/releases/tag/v0.1.0-beta.2)** adds a graphics preset menu for direct Meta PC VR and accepts both Revision B filenames.
@@ -29,7 +31,7 @@ Bring your own legally obtained **Export Revision B** ROM set. Please keep game 
 - **VR controller support:** steer, accelerate, brake, change view and feel feedback from crashes and hard landings.
 - **Smoother scene motion:** interpolation improves movement between game frames while preserving the original arcade simulation speed.
 
-Regular arcade play is the default in both editions. In the SteamVR edition, choose **Bonus → Dream Ride** at startup to explore the city without the HUD or countdown.
+Regular arcade play is the default in both editions. In beta 3, choose **Bonus → Dream Ride** at startup to explore the city without the HUD or countdown.
 
 ## Screenshots
 
@@ -46,9 +48,9 @@ Regular arcade play is the default in both editions. In the SteamVR edition, cho
 
 <sub>Single-eye screenshots from the desktop VR renderer. Game visuals belong to their respective owners.</sub>
 
-## SteamVR ride menu
+## Ride menu
 
-The SteamVR edition opens with the ride menu. You can bring it up again during play to adjust comfort, camera position and audio, or enter the original arcade settings. Direct Meta PC VR opens the arcade game immediately in beta 1. Beta 2 offers a graphics preset before the ride.
+In beta 3, both SteamVR and direct Meta PC VR open the ride menu. You can bring it up again during play to adjust comfort, camera position and audio, or enter the original arcade settings. Direct Meta PC VR opens the arcade game immediately in beta 1. Beta 2 offers a graphics preset before the ride.
 
 <table>
 <tr>
@@ -66,14 +68,14 @@ Click the **left stick** to open or close the menu. You can also hold the **left
 
 ## Getting started
 
-1. Extract the entire **HarleyVR-Windows-x64.zip** into a writable folder.
-2. Copy **one** complete, standalone **Export Revision B** ZIP into `ROMs`. **Beta 2:** Keep its existing name (`harley.zip` or `harleyb.zip`). **Beta 1:** Name the copy `harleyb.zip`. Leave the game zipped.
+1. Extract the entire player ZIP into a new writable folder.
+2. Copy **one** complete, standalone **Export Revision B** ZIP into `ROMs`. **Beta 2 and 3:** Keep its existing name (`harley.zip` or `harleyb.zip`). **Beta 1:** Name the copy `harleyb.zip`. Leave the game zipped.
 3. Choose the launcher for the PC VR software you use. **HarleyVR.exe** also lets you pick either edition.
 
 | Edition | Open first | Launch |
 | --- | --- | --- |
 | **SteamVR** | SteamVR, with your headset and controllers ready | **HarleyVR-SteamVR.exe**. Choose **Enter game** in the ride menu. |
-| **Meta PC VR** | Meta Horizon Link, with SteamVR closed | **HarleyVR-Meta.exe**. In beta 2, choose a graphics preset and press **A**. Beta 1 starts the arcade game directly. |
+| **Meta PC VR** | Meta Horizon Link, with SteamVR closed | **HarleyVR-Meta.exe**. In beta 3, choose **Enter game**. In beta 2, choose a graphics preset and press **A**. Beta 1 starts the arcade game directly. |
 
 **Want a sharper picture in SteamVR?** At startup, open **Graphics → Render quality** and select **Quality (100%)**, then choose **Back → Enter game**. A fresh install uses **Performance (50%)**. **Balanced (75%)** is a middle option if Quality affects smoothness. The percentages apply to SteamVR’s recommended width and height per eye.
 
@@ -89,6 +91,8 @@ HarleyVR uses OpenXR on 64-bit Windows. If your headset runs through SteamVR, ch
 | --- | --- | --- |
 | SteamVR | PlayStation VR2 (PS VR2), Sony’s PC adapter and Sense controllers | 120 Hz |
 | Meta PC VR | Oculus Rift S and Touch controllers | 80 Hz |
+
+The full direct Meta menu in beta 3 passed offline tests with simulated Touch input. An in-headset test on Quest Link or Air Link is still pending. To use the earlier riding build in beta 3, open **HarleyVR.exe** and select **Original Meta arcade startup and desktop graphics**.
 
 Rift S owners can [compare the three beta 2 graphics presets](Docs/RIFT-S-PRESET-COMPARISON.md) on the same stretch of road.
 
@@ -111,9 +115,9 @@ Button labels below are shown for Touch and Sense controllers.
 | Exit the game immediately | Hold both side grips for 2 seconds |
 | Save / load the selected emulator save slot | **F5** / **F7** |
 
-**SteamVR:** Click the left stick or press **Tab** to toggle the [ride menu](Docs/MENU.md). Use the right stick to move between rows, **A / Cross** to select, and **B / Circle** to go back. **Escape** opens the menu while riding or goes back inside it. Choose **Exit game** and confirm to quit.
+**Ride menu (SteamVR and beta 3 direct Meta):** Click the left stick or press **Tab** to toggle the [ride menu](Docs/MENU.md). Use the right stick to move between rows, **A / Cross** to select, and **B / Circle** to go back. **Escape** opens the menu while riding or goes back inside it. Choose **Exit game** and confirm to quit.
 
-**Meta PC VR:** **Alt+P** pauses or resumes the arcade game. **Escape** exits.
+**Classic Meta arcade gameplay:** **Alt+P** pauses or resumes the arcade game. **Escape** exits.
 
 Controller vibration covers crashes and hard landings. This beta has no headset rumble.
 
